@@ -1,0 +1,35 @@
+# What is Gen AI hallucination?
+In Generative AI, the foundation is typically some language models (typically an LLM, but also including vision models, SLMs, and other domain-specific models). In all cases, Gen AI involves passing something into the model, and the model provides a completion (response). However, the response can include information that's totally made up.  This is called hallucination.
+For example, you may provide some information to a model asking it to generate an email. The model generates it, but it adds a website or a contact phone number that you did not provide. This is a hallucination. 
+Or, you may be asking a question on a workflow, and the model returns an answer that is not based on facts or any established protocols. It simply made up something, and that is another example of hallucination. 
+# Does Gen AI hallucinate?  Is there a cure?
+In short: Yes, and No (not completely). To understand this, it is important to understand what, exactly, is Gen AI.
+## # What is Gen AI and how does it work?
+When you talk to ChatGPT, you are not talking to an LLM (I will use LLM to represent any language model; the idea is the same), but to a large application (developed by a huge team of developers over the years) that wraps around the LLM to minimize, but not eliminate, hallucination. When you ask the LLM a question or direct it to perform a task, the LLM does NOT answer, nor does it perform your task. It just calculates the most probable outcome.
+Think about your phone. When you are on your phone and type in the letters "I w" - a modern smartphone will suggest the phrase "I will", or "I want". This is not reading your mind; the phone used its internal knowledge and figures that when you type "I w" - the most likely outcome is either "I will", or "I want". 
+An LLM does pretty much the same thing. The difference is that your phone has a very limited amount of internal knowledge. Think of it as a toddler who just learned how to speak. There is a collection of words and phrases, but very limited. An LLM, on the other hand, has been trained on a massive amount of data and knowledge.  This is why LLM takes huge banks of servers and months to train. You can think of it like a science fiction where a futuristic Rev-9 (sorry, can't help with the Terminator reference), which embodies everything all the knowledge in the Library of Congress, plus pretty much everything from the net at its fingertips. This Rev-9 can anticipate and know how to respond to anything it perceives. This is why an LLM seems to be able to respond to all sorts of input. 
+However, keep in mind that the LLM is simply calculating the most likely outcome based on input and context.
+## Calculating based on Input and Context
+An LLM reacts pretty much like our brain, using knowledge and context (who, when, how, which, why, and so on).
+Let's take an example. Suppose a close friend/colleague (the who) approaches you near lunch time (the when) and says, "I am" - you are probably expecting them to say they are hungry and want to ask you to go out for lunch. If the person asking you is your up-line management or an executive (the who), and you are the admin assistant (the relationship), you are probably expecting either some tasks, or you need to provide some information, or you might need to respond on their behalf when they go out for lunch. On the other hand, if it is the month of Ramadan (the when) and you have a Muslim friend (the who) says that to you, you probably don't expect lunch to be the topic. Our brain can predict to a large degree based on our knowledge and context, and we will be right a lot of the time, but not ALL the time.  Your friend may already had lunch and just wants to chat. Your boss may indeed want to go out to lunch and ask you to come along. We can provide very good guesses - but it does NOT mean we know.
+This is the same with LLM - by nature, it is simply calculating the most likely output based on instructions (context) and your input. This is why it is called a "completion", not an answer. The LLM is simply "completing" your input and instructions, generating an output based on the most likely scenarios from its knowledge base.
+## How does it hallucinate?
+So why does it hallucinate?  Here's an example (I am using ollama with mistral:7b model):
+> Write an email to invite someone to a Mikado performance for 20 dollars.
+Here is the output (only partially shown):
+> In light of our fond friendship, I am thrilled to offer you the opportunity to attend this spectacular event at a special discounted price of $20 per ticket (regular price is $35). This exclusive offer is only available for a limited time, so don't miss out on securing your seat!
+As you can see, the LLM hallucinated the regular price of 35 dollars. Why does it do that? Probably the LLM has learned (from data used to train it) that something like a Mikado performance is usually 35 dollars. So when it is offered at 20, the LLM determined that the most likely outcome is to add that a discount has been applied. From the LLM's point of view, this is simply the most probable outcome. The LLM does not understand that this output provided information that is inaccurate. It simply did what it was trained to do. 
+Now, this is simply adding a price that does not change anything vital or substantial. However, some models may in fact add an extra URL, or a time of performance, or other information it deems appropriate. It is not doing anything wrong; it is doing exactly what it was trained to do.
+# There is no "Cure" - but there are Vaccines
+So, understand that LLM is not trying to hallucinate, but by calculating the highest probable output, it inevitably can include responses that are just inappropriate. To eliminate hallucination, you simply cannot use Gen AI.
+However, there are various ways that you can help the LLM to minimize the amount of "creative" writing it does. These include the following:
+    • Using domain-specific LLMs 
+    • Use Retrieval-Augmented Generation (RAG) 
+    • Wrap logics around the LLM (like what ChatGPT does) so you can augment user input with very specific, well tested instructions to minimize the chance of hallucination 
+    • Use guardrails to filter input and output.  
+These are beyond the scope of this blog and will be discussed elsewhere.
+# Garbage In, Garbage Out
+A quick note on LLM. Note that LLM needs to be trained to learn its knowledge. However, this means there is also a high risk of garbage in, garbage out.  When the training data is bad (ie, includes inaccuracies, bias, or malicious content such as hate, abusive, or profanity), the LLM is bad. It does not try to understand or verify the information, and it has no "moral" standard to know if something is good or bad. It is therefore important to understand how, and with what data, a model has been trained.
+In particular, guardrails are often necessary to ensure input (user's query or tasks) and output (model completion) do not contain such things as swear words, racial discrimination slangs, or other inappropriate content. 
+
+
