@@ -12,5 +12,7 @@ On more than one occasion, I have forwarded some important information I gleaned
 This is flipping case two on its head. In my previous role, I created a lot of hands-on exercises. Despite the best effort to make things clear as day, you always have folks who just do not read instructions and then complain about how things don't work. These can include some "power" folks (fill in whatever is in your mind. When you walk through it with them according to the proper steps, the problem disappears. Now you are told, "Well, it wasn't working yesterday!" Instead of pointing out the obvious, I sometimes use the following:
 * "LOL, perhaps it was just a hallucination wink-wink." It's a gentle way to say I believe you did run into this, but it's your fault.
 * "LOL, the LLM/tool/app must have hallucinated." This one is used when I want to say it's your fault, but I redirected to somewhere else so the person does not get upset.
+
 The advantage is that hallucination with Gen AI is such a cliche that people will just laugh it off, even when they may suspect that I am saying it's their fault.
 # Case n - Dilbert's section tbd
+I am sure I will have more chances to use "hallucination" in the future - so this is gonna be a living doc like Dilber's cartoon...
