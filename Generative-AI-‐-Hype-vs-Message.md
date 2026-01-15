@@ -33,12 +33,26 @@ It is even harder for customers, who often take years to implement and roll out 
 
 ## Who is implementing it?
 Let's look at some numbers.
-* In this [Gartner 2025 Report](https://www.gartner.com/en/documents/6587902), on average, only 41% of gen AI product reaches production. If you have access to Gartner research, you can find more information and this 41% are likely not business-critical use cases.
-* In [another article](https://www.gartner.com/en/newsroom/press-releases/2024-07-29-gartner-predicts-30-percent-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025), Garter also predicted that 30% of Gen AI projects will be abandoned afte Proof of Concept by the end of 2025.
+* In this [Gartner 2025 Report](https://www.gartner.com/en/documents/6587902), on average, only 41% of gen AI product reaches production. If you have access to Gartner research, you can find more information, and this 41% are likely not business-critical use cases.
+* In [another article](https://www.gartner.com/en/newsroom/press-releases/2024-07-29-gartner-predicts-30-percent-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025), Gartner also predicted that 30% of Gen AI projects will be abandoned afte Proof of Concept by the end of 2025.
 
-It is also beyond Gartner and numbers. See this 
+It is also beyond Gartner and numbers. See [this article](https://garymarcus.substack.com/p/generative-ais-crippling-and-widespread) that highlights some fundmental issue with how LLMs were designed and that they are not yet close to cracking open-ended, complex real life issues.
 
 ## Human circumstances are just fluid and complex
 The thing is, we are talking about replacing very complex systems that often need a human touch. Say you are filing an insurance claim under special circumstances. It is likely not described in all the multi-inch binders of claims menus. Now, how does an agent figure it out? It has no information to go on (as in a RAG case), and its internal knowledge is likely devoid of anything useful. The best outcome is probably telling the user to wait on the phone for a real person (who needs to interpret the spirit of the guideline); any other answers it provides will likely be wrong or unacceptable. 
 
 While most people would love to save time and let AI agents (or whatever comes next) handle their tasks quickly, I bet most people want to talk to someone to explain their situations if the mechanical voice tells you no, or something you don't understand, or just that your case is "outside of the guidelines".
+
+# So - another unicorn?
+To be fair, Generative AI does represent an important watershed moment in how AI can be applied to make many human tasks faster, easier, and can scale to a much larger degree. It is very good for tasks such as:
+* Generation (of text, images, based on input)
+* Summarization
+* Translation (human or programming languages)
+* Summarization
+* Extraction
+* Coding tasks
+* Chat
+
+Just within this list alone, enterprises can find great value in reducing manual labor and speeding up processes. Procedures such as Retrieval-Augmented Generation (RAG) have greatly reduced hallucination, and there are sufficient advances to provide tooling and applications to support enterprise-grade use cases. 
+
+However, customers should go into Generative AI with an open eye and not be too quick to buy into all the promises and hypes for solving your company's core, business-critical use cases with the level of robustness, accuracy, precision, and privacy compliance as what is already in place. Vendor CEOs and pundits are keen to point out all the WOW moments in presentations and flashy PowerPoints. Just keep in mind that until you can test it in your environment, under your conditions, these are not much more than a business dangling a potential carrot which may or may not be a mirage done with a mocked-up environment. 
