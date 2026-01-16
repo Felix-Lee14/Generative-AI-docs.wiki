@@ -8,5 +8,7 @@ Consider teaching children with as many resources as you want. You can use books
 
 So one of the factors in how **big** the LLM will be is how much you want it to know, the number of disciplines and branches of knowledge you want it to know.
 
+## Quality of training material is vital
+Suppose you haven't paid a lot of attention to where you got your training material. You might use outdated books (for example, programming languages are quickly outdated), Web pages may contain personal (may be wrong or biased)
 
 
