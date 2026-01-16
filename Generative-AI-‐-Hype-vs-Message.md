@@ -43,7 +43,7 @@ The thing is, we are talking about replacing very complex systems that often nee
 
 While most people would love to save time and let AI agents (or whatever comes next) handle their tasks quickly, I bet most people want to talk to someone to explain their situations if the mechanical voice tells you no, or something you don't understand, or just that your case is "outside of the guidelines".
 
-# So - another unicorn?
+# So - another unicorn or another tech mirage?
 To be fair, Generative AI does represent an important watershed moment in how AI can be applied to make many human tasks faster, easier, and can scale to a much larger degree. It is very good for tasks such as:
 * Generation (of text, images, based on input)
 * Summarization
@@ -55,4 +55,4 @@ To be fair, Generative AI does represent an important watershed moment in how AI
 
 Just within this list alone, enterprises can find great value in reducing manual labor and speeding up processes. Procedures such as Retrieval-Augmented Generation (RAG) have greatly reduced hallucination, and there are sufficient advances to provide tooling and applications to support enterprise-grade use cases. 
 
-However, customers should go into Generative AI with an open eye and not be too quick to buy into all the promises and hypes for solving your company's core, business-critical use cases with the level of robustness, accuracy, precision, and privacy compliance as what is already in place. Vendor CEOs and pundits are keen to point out all the WOW moments in presentations and flashy PowerPoints. Just keep in mind that until you can test it in your environment, under your conditions, these are not much more than a business dangling a potential carrot which may or may not be a mirage done with a mocked-up environment. 
+However, customers should go into Generative AI with an open eye and not be too quick to buy into all the promises and hypes for solving your company's core, business-critical use cases with the level of robustness, accuracy, precision, and privacy compliance as what is already in place. Vendor CEOs and pundits are keen to point out all the WOW moments in presentations and flashy PowerPoints. Just keep in mind that until you can test it in your environment, under your conditions, these are not much more than a business dangling a potential carrot, which may or may not be a mirage done with a mocked-up environment. 
