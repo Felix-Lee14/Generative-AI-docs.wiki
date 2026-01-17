@@ -9,6 +9,16 @@ Consider teaching children with as many resources as you want. You can use books
 So one of the factors in how **big** the LLM will be is how much you want it to know, the number of disciplines and branches of knowledge you want it to know.
 
 ## Quality of training material is vital
-Suppose you haven't paid a lot of attention to where you got your training material. You might use outdated books (for example, programming languages are quickly outdated), Web pages may contain personal (may be wrong or biased)
+Suppose you haven't paid a lot of attention to where you got your training material. You might use outdated books (for example, programming languages are quickly outdated); Web pages may have content that is wrong or biased; statements in articles may be opinions and not facts. The LLM does not check on its own. Worse, there is no ethical, moral, or value judgment (I am speaking about the raw, base LLM, not the expensively tuned ones). If you feed it thousands of articles and always associate the word "overrated" with Gen AI, then the LLM simply sees that as a highly probable match. And when you ask anything about Gen AI, it will likely respond with "overrated". And if you read in a lot of articles or data that contains swear words, then your LLM will become foul-mouthed.
+
+This is just garbage-in, garbage-out. This is much more of a problem in the early days when vendors are less discriminating about their training data source. Today, many filter out hate, abusive and profane (HAP) content. However, this is not sufficient. You still must have good data. For business, there must be no copyrighted data, or the LLM may output items that can cause you a business lawsuit.
+
+## Reciting Hamlet in Swahili is nice....
+The reason why LLM can be so big is that it can be trained with all sorts of data. It may have the entire catalogue of Shakesphere's collection, and it could have learned all sorts of languages. In a global setting, you might want to teach a Hamlet class in a different language. However, that is a very rare request that 99% of users would not need to perform. Having an LLM knowing all sorts of non-business knowledge is great for general consumption, but is wasted for business. It simply means it is much more expensive to run. Think about hiring a programmer for Python coding. You just need someone trained in Python, and that is sufficient. You can, of course, hire someone who is an SME in all sorts of programming languages - it just means that you will have to pay a much higher salary for skills you don't need. 
+
+This is why huge LLMs are slowly falling out of favor. Initially, they need to be big because the variety of general users represents a huge range of requests and queries. The LLMs need to know a lot to create this "WOW" moment across the globe. But general users do not generate revenue - businesses do. Businesses, however, have found that most of the LLM knowledge is meaningless for them and is simply an extremely heavy overhead. This is what gives rise to SLMs and domain-specific models.
+
+## Larger can be more creative
+Another reason why large LLMs can be problematic is that they can be more creative or stubborn when the training data is not well-balanced Again, keep in mind that LLMs are probability machines.
 
 
