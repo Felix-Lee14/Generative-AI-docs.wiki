@@ -26,6 +26,12 @@ If an LLM was trained with millions of relevant, but different, entries on a top
 ## What about Domain-Specific models
 Beyond LLM and SLM, there is also the notion of Domain-Specific model. Instead of focusing on size, it focuses more on specific knowledge branch (domain) used to train the model. So for example models may be trained superficially to handle audio, image, legal matters, or finance tasks. Again - these are terms used to provide a concept. The problem is that just because you use a US or EMEA built legal model, it does not mean it is good at handling AP cases. The bottom line is that you always have to look at what data was used to train the model, and how close they are to your specific use cases. 
 
-So transparency is an important factor in selecting models. 
+So transparency is an important factor in selecting models. You want vendors who can tell you what went into the recipe when cooking the model.
+
+## High level rule of thumb
+* LLM - typically can handle a lot of tasks fairly well as is. If you are doing something general, not required to be too precise all the time, this may be fine. Otherwise be wary about cost, especially if you need to tune.
+* SLM - be careful what’s considered “small” by a vendor as there is no real definition. One person’s small can be another’s medium/large. SLM typically are easier and cheaper to tune, but you may need different SLM or tuning to address multiple use cases.
+* Domain-Specific - these are good if you can find the right one, and generally may be even easier to tune to your specific use cases.
+* **In All Cases** - you must test. By nature Gen AI models are not predictable, and do not assume they have been tested for your use cases. Gen AI can be powerful, but only if you have the proper model with proper tweaking/tuning.
 
 
