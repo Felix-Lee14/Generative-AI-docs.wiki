@@ -19,6 +19,13 @@ The reason why LLM can be so big is that it can be trained with all sorts of dat
 This is why huge LLMs are slowly falling out of favor. Initially, they need to be big because the variety of general users represents a huge range of requests and queries. The LLMs need to know a lot to create this "WOW" moment across the globe. But general users do not generate revenue - businesses do. Businesses, however, have found that most of the LLM knowledge is meaningless for them and is simply an extremely heavy overhead. This is what gives rise to SLMs and domain-specific models.
 
 ## Larger can be more creative
-Another reason why large LLMs can be problematic is that they can be more creative or stubborn when the training data is not well-balanced Again, keep in mind that LLMs are probability machines.
+Another reason why large LLMs can be problematic is that they can be more creative or stubborn when the training data is not well-balanced Again, keep in mind that LLMs are probability machines. The bigger the LLM, the more possible outcomes it is aware of and so it can be more creative. This is why, when you are writing a story, a larger LLM is better (provided you don’t have to pay for it).
+
+If an LLM was trained with millions of relevant, but different, entries on a topic, it has a large set of possible outcomes and so its response may show many different answers if you repeatedly ask the same question. However, if the millions of entries are all similar, then you always get pretty much the same answer no matter how many times you ask, or even if you change how you ask. I have users saying they try to get some models (or apps) to rewrite something but it just cannot (or will not). This again have something to do with the data, and also the wrapping applications.
+
+## What about Domain-Specific models
+Beyond LLM and SLM, there is also the notion of Domain-Specific model. Instead of focusing on size, it focuses more on specific knowledge branch (domain) used to train the model. So for example models may be trained superficially to handle audio, image, legal matters, or finance tasks. Again - these are terms used to provide a concept. The problem is that just because you use a US or EMEA built legal model, it does not mean it is good at handling AP cases. The bottom line is that you always have to look at what data was used to train the model, and how close they are to your specific use cases. 
+
+So transparency is an important factor in selecting models. 
 
 
