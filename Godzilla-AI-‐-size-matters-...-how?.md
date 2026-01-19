@@ -18,20 +18,29 @@ The reason why LLM can be so big is that it can be trained with all sorts of dat
 
 This is why huge LLMs are slowly falling out of favor. Initially, they need to be big because the variety of general users represents a huge range of requests and queries. The LLMs need to know a lot to create this "WOW" moment across the globe. But general users do not generate revenue - businesses do. Businesses, however, have found that most of the LLM knowledge is meaningless for them and is simply an extremely heavy overhead. This is what gives rise to SLMs and domain-specific models.
 
+## Harder to teach someone with thirty PhDs than just one?
+Imagine walking into a room and needing to teach two candidates something they know nothing about. Both of them are already SME in the topic, but do not know your specifics. The difference is that one person has thirty PhDs under the belt, and the other just the one (your topic). What do you think might happen?
+
+The one-PhD person will only focus on the subject, ask relevant questions, and learn the specifics. 
+
+The other? Probably end up asking and trying to digest the information in relation to all thirty fields. Some will be relevant, and others may be somewhat related, and still others have nothing to do with what you are teaching. The 30-PhD person will try to assimilate the new knowledge everywhere. However, all of that was for the benefit of the person, not your use case.
+
+This is the same with LLM compared with SLM (I am using these terms in a relative sense). Training large models take a lot more time and resources than smaller models.
+
 ## Larger can be more creative
-Another reason why large LLMs can be problematic is that they can be more creative or stubborn when the training data is not well-balanced Again, keep in mind that LLMs are probability machines. The bigger the LLM, the more possible outcomes it is aware of and so it can be more creative. This is why, when you are writing a story, a larger LLM is better (provided you don’t have to pay for it).
+Another reason why large LLMs can be problematic is that they can be more creative or stubborn when the training data is not well-balanced. Again, keep in mind that LLMs are probability machines. The bigger the LLM, the more possible outcomes it is aware of, and so it can be more creative. This is why, when you are writing a story, a larger LLM is better (provided you don’t have to pay for it).
 
-If an LLM was trained with millions of relevant, but different, entries on a topic, it has a large set of possible outcomes and so its response may show many different answers if you repeatedly ask the same question. However, if the millions of entries are all similar, then you always get pretty much the same answer no matter how many times you ask, or even if you change how you ask. I have users saying they try to get some models (or apps) to rewrite something but it just cannot (or will not). This again have something to do with the data, and also the wrapping applications.
+If an LLM was trained with millions of relevant, but different, entries on a topic, it has a large set of possible outcomes, and so its response may show many different answers if you repeatedly ask the same question. However, if the millions of entries are all similar, then you always get pretty much the same answer no matter how many times you ask, or even if you change how you ask. I have users saying they try to get some models (or apps) to rewrite something, but it just cannot (or will not). This again has something to do with the data, and also the wrapping applications.
 
-## What about Domain-Specific models
-Beyond LLM and SLM, there is also the notion of Domain-Specific model. Instead of focusing on size, it focuses more on specific knowledge branch (domain) used to train the model. So for example models may be trained superficially to handle audio, image, legal matters, or finance tasks. Again - these are terms used to provide a concept. The problem is that just because you use a US or EMEA built legal model, it does not mean it is good at handling AP cases. The bottom line is that you always have to look at what data was used to train the model, and how close they are to your specific use cases. 
+## What about Domain-Specific models?
+Beyond LLM and SLM, there is also the notion of a Domain-Specific model. Instead of focusing on size, it focuses more on a specific knowledge branch (domain) used to train the model. So, for example, models may be trained superficially to handle audio, image, legal matters, or finance tasks. Again, these are terms used to provide a concept. The problem is that just because you use a US or EMEA-built legal model, it does not mean it is good at handling AP cases. The bottom line is that you always have to look at what data was used to train the model, and how close they are to your specific use cases. 
 
 So transparency is an important factor in selecting models. You want vendors who can tell you what went into the recipe when cooking the model.
 
-## High level rule of thumb
-* LLM - typically can handle a lot of tasks fairly well as is. If you are doing something general, not required to be too precise all the time, this may be fine. Otherwise be wary about cost, especially if you need to tune.
-* SLM - be careful what’s considered “small” by a vendor as there is no real definition. One person’s small can be another’s medium/large. SLM typically are easier and cheaper to tune, but you may need different SLM or tuning to address multiple use cases.
+## High-level rule of thumb
+* LLM - typically can handle a lot of tasks fairly well as is. If you are doing something general or want to handle multiple use cases with a single model, and you do not require precision all the time, this can be a great fit. Otherwise, be wary about cost, especially if you need to tune.
+* SLM - Be careful what’s considered “small” by a vendor, as there is no real definition. One person’s small can be another’s medium/large. SLM typically is easier and cheaper to tune, but you may need different SLM or tuning to address multiple use cases.
 * Domain-Specific - these are good if you can find the right one, and generally may be even easier to tune to your specific use cases.
-* **In All Cases** - you must test. By nature Gen AI models are not predictable, and do not assume they have been tested for your use cases. Gen AI can be powerful, but only if you have the proper model with proper tweaking/tuning.
+* **In All Cases** - you must test. By nature, Gen AI models are not predictable, and do not assume they have been tested for your use cases. Gen AI can be powerful, but only if you have the proper model with proper tweaking/tuning.
 
 
