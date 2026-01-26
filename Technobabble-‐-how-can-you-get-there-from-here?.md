@@ -9,7 +9,19 @@ You should not be surprised. This is no different from the marketing and adverti
 I will say that this is asking the wrong question. Perhaps it is better to ask two other questions - which I will explore below.
 
 ### How do you "get there from here"?
-So we are back to our title. Many Gen AI descriptions are not totally far-fetched. Gen AI apps such as ChatGPT, Gemini (I am using the most basic definition - these things are fundamentally an application of Gen AI capabilities) have come a long way. They are now truly remarkable in their ability to generate quality responses to queries. Self-driving cars surely exist. There are plenty of demos of agentic AI that look amazing, showcasing lightning speed in returning responses to complex questions or executing multi-step workflows, or writing pages of code when you provide a simple natural language request.
+So we are back to our title. Many Gen AI descriptions are not totally far-fetched. Gen AI apps such as ChatGPT, Gemini (I am using the most basic definition - these things are fundamentally an application of Gen AI capabilities) have come a long way. They are now truly remarkable in their ability to generate quality responses to queries. Self-driving cars surely exist. There are plenty of demos of agentic AI that look amazing, showcasing lightning speed in returning responses to complex questions or executing multi-step workflows, or writing pages of code when you provide a simple natural language request. 
+
+So there are certainly _**instances**_ where Gen AI seems to demo amazing capabilities. Isn't that great for the rest of us? Well, not quite. There are several problems:
+* You can't walk into your neighbourhood Best Buy, Costco, Apple Store, or other large stores to order whatever system to deliver these.
+* These are often futuristic platforms, sort of like watching a movie trailer. You see the highlights, but the movie is not out yet.
+* Any capabilities shown in a demo may not translate easily (if at all) to your use cases
+
+Let's unpack this a bit. Demons often use highly specialized and configured setups. In the case of Gen AI, this may include dedicated banks of GPUs or other special chips (for example, Groq's LPUs). The UI you see may be mocked up just for the demo and workarounds to make the demo successful. Is it a fake then? Well, no, it just means that unless you have the _exact_ setup and the _exact_ use case, there is no guarantee that anything would work.
+
+Then there is the issue of having the exact setup. You would need an entire ecosystem in place (data center, banks of GPUs, high-speed connect, high-speed storage), which would cost an arm and a leg. You can try the Cloud. With the speed of innovation and super-rapid changes, however, such advanced and specific setups may only exist in limited environments. It may be affordable, but if you are doing enterprise level workload, it will still be very expensive.
+
+Most importanly are your use cases. If you see an agent merrily writing pages of Python code, it does not mean that it can develop code in your environment. 
+
 
 
 
