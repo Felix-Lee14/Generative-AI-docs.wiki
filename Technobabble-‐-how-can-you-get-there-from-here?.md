@@ -3,7 +3,13 @@ I can't resist borrowing a book title from Shirley Maclaine (my apologies to the
 ## Painting a Bright Future
 I have been involved in the development and enablement of many "bleeding-edge" technologies: simple and parallel databases, Big Data, Internet of Things, middleware, cloud computing, "unlimited" scalability, hybrid cloud, the rise of Linux, and, most recently, Generative AI. In my experience, there is always an avalanche of uber-positive messaging about the technology. If there is a difference with Generative AI, it is in how quickly the messages change from great innovation to nigh-on a digital messiah. Indeed, Elon Musk predicted that AI could become smarter than any human by the end of this year (2026). [Elon Musk says AI will outsmart humans by the end of this year](https://uk.finance.yahoo.com/news/elon-musk-says-ai-outsmart-164032831.html). You have other CEOs and AI netizens proclaiming that Gen AI will create new drugs, discover new scientific theories, improve human lives, and generate billions to trillions in industry. 
 
-You should not be surprised. This is no different from the marketing and advertising for many products. The strategy is always paint a colorful and bright future. Look how great you look after following this 
+You should not be surprised. This is no different from the marketing and advertising for many products. The strategy is always to paint a colorful, bright future. Look how great someone looks after following this diet or exercise routine! Look what you can do once you own this car. How wonderful are self-driving vehicles! And by jove, Generic AI and agents are going to save your company tons of money, speed everything up, make you more secure, robust, and scalable, and give you unlimited potential! Pundits are telling you how easy it is to make thousands of dollars daily exploiting AI. There is nothing that an AI-infused world cannot do for you, and there is no end to innovation and improvement, or as Elon puts it, extending "consciousness beyond Earth" (whatever that means to you).
+
+## Reality? Or Illusion?
+I will say that this is asking the wrong question. Perhaps it is better to ask two other questions - which I will explore below.
+
+### How do you "get there from here"?
+So we are back to our title. Many Gen AI descriptions are not totally far-fetched. Gen AI apps such as ChatGPT, Gemini (I am using the most basic definition - these things are fundamentally an application of Gen AI capabilities) have come a long way. They are now truly remarkable in their ability to generate quality responses to queries. Self-driving cars surely exist. There are plenty of demos of agentic AI that look amazing, showcasing lightning speed in returning responses to complex questions or executing multi-step workflows, or writing pages of code when you provide a simple natural language request.
 
 
 
