@@ -3,6 +3,10 @@ I can't resist borrowing a book title from Shirley Maclaine (my apologies to the
 ## Painting a Bright Future
 I have been involved in the development and enablement of many "bleeding-edge" technologies: simple and parallel databases, Big Data, Internet of Things, middleware, cloud computing, "unlimited" scalability, hybrid cloud, the rise of Linux, and, most recently, Generative AI. In my experience, there is always an avalanche of uber-positive messaging about the technology. If there is a difference with Generative AI, it is in how quickly the messages change from great innovation to nigh-on a digital messiah. Indeed, Elon Musk predicted that AI could become smarter than any human by the end of this year (2026). [Elon Musk says AI will outsmart humans by the end of this year](https://uk.finance.yahoo.com/news/elon-musk-says-ai-outsmart-164032831.html). You have other CEOs and AI netizens proclaiming that Gen AI will create new drugs, discover new scientific theories, improve human lives, and generate billions to trillions in industry. 
 
+You should not be surprised. This is no different from the marketing and advertising for many products. The strategy is always paint a colorful and bright future. Look how great you look after following this 
+
+
+
 
 
 
