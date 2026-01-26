@@ -1,0 +1,1 @@
+https://www.crn.com/news/ai/2024/6-bold-statements-by-nvidia-ceo-jensen-huang-on-ai-s-future?page=6
