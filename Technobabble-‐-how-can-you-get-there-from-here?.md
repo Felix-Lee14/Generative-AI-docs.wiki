@@ -20,8 +20,11 @@ Let's unpack this a bit. Demons often use highly specialized and configured setu
 
 Then there is the issue of having the exact setup. You would need an entire ecosystem in place (data center, banks of GPUs, high-speed connect, high-speed storage), which would cost an arm and a leg. You can try the Cloud. With the speed of innovation and super-rapid changes, however, such advanced and specific setups may only exist in limited environments. It may be affordable, but if you are doing enterprise level workload, it will still be very expensive.
 
-Most importanly are your use cases. If you see an agent merrily writing pages of Python code, it does not mean that it can develop code in your environment. 
+Most importanly are your use cases. If you see an agent merrily writing pages of Python code, it does not mean that it can develop code in your environment. In a demo, the goal is to show that Gen AI can write a complex and large piece of code. For business, you need it to write code for your problem; using your business protocol, conventions, guidelines, integrating with your world, and solving your very specific business problems. The basic capability is there, but you need to provide a lot of training, testing, configuring, and integrating with your legacy system for it to work as advertised. The following articles provide clues to some practical issues:
+* [Why Generative AI Coding Tools and Agents Do Not Work For Me](https://blog.miguelgrinberg.com/post/why-generative-ai-coding-tools-and-agents-do-not-work-for-me) 
+* [BREAKING NEWS: AI coding may not be helping as much as you think](https://garymarcus.substack.com/p/breaking-news-ai-coding-may-not-be)
 
+This is not knocking AI-generated code. Gen AI
 
 
 
