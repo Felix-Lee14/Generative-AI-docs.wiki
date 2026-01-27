@@ -24,9 +24,9 @@ Most importanly are your use cases. If you see an agent merrily writing pages of
 * [Why Generative AI Coding Tools and Agents Do Not Work For Me](https://blog.miguelgrinberg.com/post/why-generative-ai-coding-tools-and-agents-do-not-work-for-me) 
 * [BREAKING NEWS: AI coding may not be helping as much as you think](https://garymarcus.substack.com/p/breaking-news-ai-coding-may-not-be)
 
-This is not knocking AI-generated code. Gen AI
+This is not knocking AI-generated code. Gen AI is absolutely great for generating code snippets for everyday, repetitive tasks; it works very well with code translation (for example, from COBOL to Java). For such tasks, AI coding can and does improve efficiencies. However, if you need to write code for a brand new use case that must observe your business protocol, you should not (not yet) assume you can just ask Gen AI to crank it out perfectly. As the articles above state, you may not save a lot of time, and you must always test thoroughly. 
 
-
+These are just **some** concerns and issues. The net is that Gen AI proponents, CEOs, and the like will talk about how beautiful the world would be when there is global peace, and everyone loves everyone else. That is completely true. The big problem is that you have to get there first, and that path is difficult with all sorts of obstacles. 
 
 
 
