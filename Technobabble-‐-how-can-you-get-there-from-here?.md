@@ -26,29 +26,18 @@ Most importanly are your use cases. If you see an agent merrily writing pages of
 
 This is not knocking AI-generated code. Gen AI is absolutely great for generating code snippets for everyday, repetitive tasks; it works very well with code translation (for example, from COBOL to Java). For such tasks, AI coding can and does improve efficiencies. However, if you need to write code for a brand new use case that must observe your business protocol, you should not (not yet) assume you can just ask Gen AI to crank it out perfectly. As the articles above state, you may not save a lot of time, and you must always test thoroughly. 
 
-These are just **some** concerns and issues. The net is that Gen AI proponents, CEOs, and the like will talk about how beautiful the world would be when there is global peace, and everyone loves everyone else. That is completely true. The big problem is that you have to get there first, and that path is difficult with all sorts of obstacles. 
+These are just **some** concerns and issues. The net is that Gen AI proponents, CEOs, and the like will talk about how beautiful the world would be when there is global peace, and everyone loves everyone else. That is completely true. The big problem is that **you have to get there first**, and that path is difficult with all sorts of expenive obstacles. 
 
+### Enterprise-ready or Web-ready?
+The steam engine was one key invention that drove the Industrial Revolution. It provided raw power unavailable to that point. All sorts of industries can adopt it for their own use. 
 
+In today's world, however, things are very different - we are truly a "web- world" in that very few (if any) large enterprises are truly standalone. There is so much interaction and information exchange going on. 
 
+Here's my recent experience (for my privacy, I am changing some of the data points, but you get the idea). I worked with company A, but we were both in company B's office. A has left early, and at the end of the day, B provided me with an instruction sheet for the next step. Several days later, I found that some vital information was missing. I contacted A, and it turned out they are off on Friday. I contacted B and was put on an AI phone app that provided no clear option for what I needed to know. I found an email for B, but the response was: Sorry, yeah, we gave you the parting instructions, but you need to talk to A for the missing details. 
 
+The issue I am trying to illustrate here is that Gen AI is still very much at an enterprise-level discussion. The use cases are around optimizing workflows within an enterprise using agents. We already examined that benefits require you to "get there first". Once you "get there", you can reap internal benefits. However, this does not necessarily pass on to your customers. You may have to communicate, set up contracts, and work with invoices across suppliers or vendors. You may need to work with a global partner (or even your own company), who may need to follow different local regulations. Can your AI system perform proper handshakes with other AI systems? What about security and privacy standards? These are just some issues that need to be solved. Are there established and well-adopted protocols for these? It is always as fast as the slowest/weakest link. 
 
+From the customer's point of view, a web-ready Gen AI is what's required.
 
-
-
-
-
-
-
-
-Take Generative AI, for example:
-* [Sam Altman thinks AI will have 'novel insights' next year](https://techcrunch.com/2025/06/11/sam-altman-thinks-ai-will-have-novel-insights-next-year/), so he expects that by 2026, AI can have original thoughts.
-* [Sam Altman predicts AI will surpass human intelligence by 2030](https://www.businessinsider.com/sam-altman-predicts-ai-agi-surpass-human-intelligence-2030-2025-9)
-* [The Gentle Singularity](https://blog.samaltman.com/the-gentle-singularity) - think of it as "digital superintelligence" - your Skynet, Cortana, 
-* [Infinite Memory, Limitless Agents: How MemGPT is Redefining AI's Cognitive Horizon](https://www.linkedin.com/pulse/infinite-memory-limitless-agents-how-memgpt-ais-horizon-jothi-moorthy-evjoc/)
-* [2026: The year of Agentic AI, and a new era for finance](https://www.lloydsbankinggroup.com/insights/2026-the-year-of-agentic-ai-and-a-new-era-for-finance.html#:~:text=At%20Lloyds%20Banking%20Group%2C%20we,improvement%20%2D%20it's%20a%20paradigm%20shift.)
-* [The age of AI Agentics is here](https://finance.yahoo.com/news/jensen-huang-declares-age-agentic-154517698.html) when companies move towards "Digital Employees"
-* [Nvidia CEO Jensen Huang says AI won’t be the job killer everyone fears.](https://www.cnbc.com/2026/01/21/nvidia-ceo-jensen-huang-says-ai-wont-be-the-job-killer-everyone-fears-heres-why.html)
-
-## Your journey starts with a seller
-The context here is an enterprise trying to address a business requirement. Let's skip all the scope-defining, budgeting, Request-for-Information (RFI), and other business processes. You are now ready to entertain  
+None of this is to say that Gen AI won't get there. However, unless you have a monopoly (sort of like how Microsoft cornered the business and personal computer until Linux crashed the party), every vendor will want to do things their way (to control a bigger piece of the maket pie) and this will take time.  
 
