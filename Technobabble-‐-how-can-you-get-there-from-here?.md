@@ -16,7 +16,7 @@ So there are certainly _**instances**_ where Gen AI seems to demo amazing capabi
 * These are often futuristic platforms, sort of like watching a movie trailer. You see the highlights, but the movie is not out yet.
 * Any capabilities shown in a demo may not translate easily (if at all) to your use cases
 
-Let's unpack this a bit. Demons often use highly specialized and configured setups. In the case of Gen AI, this may include dedicated banks of GPUs or other special chips (for example, Groq's LPUs). The UI you see may be mocked up just for the demo and workarounds to make the demo successful. Is it a fake then? Well, no, it just means that unless you have the _exact_ setup and the _exact_ use case, there is no guarantee that anything would work.
+Let's unpack this a bit. Demos often use highly specialized and configured setups. In the case of Gen AI, this may include dedicated banks of GPUs or other special chips (for example, Groq's LPUs). The UI you see may be mocked up just for the demo and workarounds to make the demo successful. Is it a fake then? Well, no, it just means that unless you have the _exact_ setup and the _exact_ use case, there is no guarantee that anything would work.
 
 Then there is the issue of having the exact setup. You would need an entire ecosystem in place (data center, banks of GPUs, high-speed connect, high-speed storage), which would cost an arm and a leg. You can try the Cloud. With the speed of innovation and super-rapid changes, however, such advanced and specific setups may only exist in limited environments. It may be affordable, but if you are doing enterprise level workload, it will still be very expensive.
 
