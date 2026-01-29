@@ -16,4 +16,14 @@ This demonstrates good reasoning capabilities. I mean, I have used both methods 
 ### The Bad
 The problem here is that this is just like a high school math problem. The roots are integers that factor perfectly into the number 6. In real life, nothing is ever that neat. The roots may not all be integers, and may not even be all real numbers.
 
-When I tried to change the input (for example, change 6 to 7), you get some weird answers. The reasoning is still sound, but  
+When I tried to change the input (for example, change 6 to 7), you get some weird answers. The reasoning is still sound, but the models I used were looking for integers, and when that does not work, they made up some answers.
+
+### The Ugly
+One of the models I tried would factor out the first root and reduce the equation to a quadratic. It then applied the quadratic equation. Personally, I like the logic as this looks to be better able to handle non-integer roots. In some ways, it is (disclaimer - I did not try with complex roots). However, there is a problem. I ran the same equation more than one and I got different answers. This again shows that the model was not truly "answering". It might know how it can get the answer, but it does not mean it can perform it properly, or at least consistently.
+
+In some way, this is worse. It is better to get an obviously wrong answer than to have a "possibly" wrong answer.
+
+## Epilogue
+While there are still kinks in reasoning models, they do represent a great step forward. It is performing human-like thinking to solve problems instead of just simple probability calculation. That said, it is still a long way from the reasoning capability of a trained person. 
+
+Another caveat is that, a reasoning model often consumes tokens in reasoning. You can end up paying a lot more.
